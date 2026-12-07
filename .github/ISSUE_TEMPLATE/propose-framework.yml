@@ -1,0 +1,17 @@
+name: "🧩 Propose a Neuro-Symbolic Framework or Coupled System"
+description: "Suggest an SDK, differentiable logic library, or solver-guided architecture."
+title: "[Framework]: "
+labels: ["framework", "enhancement"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Framework Name & GitHub/Paper URL
+    validations:
+      required: true
+  - type: textarea
+    id: mechanism
+    attributes:
+      label: Kautz Type, Symbolic Solver Core & License
+    validations:
+      required: true

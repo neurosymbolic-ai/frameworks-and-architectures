@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Neuro-Symbolic Frameworks & Architectures: Kautz Taxonomy, Coupled SDKs & Formal Agent Blueprints"
+message: "If you reference this taxonomy, comparison dataset, or executable reference suite in research or engineering documentation, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Neuro-Symbolic AI Open Collective"
+repository-code: "https://github.com/neurosymbolic-ai/frameworks-and-architectures"
+url: "https://neurosymbolic-ai.github.io/frameworks-and-architectures/"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-07"
+keywords:
+  - "neuro-symbolic AI"
+  - "LLM-Modulo"
+  - "Henry Kautz taxonomy"
+  - "Scallop"
+  - "DeepProbLog"
+  - "LTNtorch"
+  - "formal verification"

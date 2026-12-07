@@ -1,0 +1,18 @@
+framework_or_system,url,kautz_type,category,symbolic_core,language_and_license
+Scallop (scallopy),https://github.com/scallop-lang/scallop,Type 4 (Neuro:Symbolic -> Neuro),Differentiable Datalog SDK,Rust Semi-Naive Datalog + Provenance Semirings,Rust / Python · MIT
+DeepProbLog & ProbLog 2,https://github.com/ML-KULeuven/deepproblog,Type 4 (Neuro:Symbolic -> Neuro),Probabilistic Logic Programming,Sentential Decision Diagrams (SDD) Exact WMC,Python / Prolog · Apache-2.0
+NeurASP,https://github.com/azreasoners/NeurASP,Type 4 (Neuro:Symbolic -> Neuro),Neural Answer Set Programming,Potassco Clingo Stable-Model Semantic Gradients,Python / ASP · MIT
+LTNtorch (Logic Tensor Networks),https://github.com/tommasocarraro/LTNtorch,Type 5 (Neuro_{Symbolic}),Continuous Fuzzy Real Logic,Product Real Logic SatAgg Tensors,PyTorch · MIT
+IBM Logical Neural Networks (LNN),https://github.com/IBM/LNN,Type 5 (Neuro_{Symbolic}),Bounds-Preserving Neural Logic,"Bidirectional [L, U] Truth-Bound Neurons",Python · Apache-2.0
+PyReason,https://github.com/lab-v2/pyreason,Type 3 (Neuro | Symbolic),Temporal & Open-World Graph Logic,"Numba JIT Annotated [l, u] Fixpoint Deduction",Python · BSD-3
+DomiKnowS & NeuPSL,https://github.com/linqs/neupsl,Type 4 / Type 5,Probabilistic Soft Logic & ILP,Convex Hinged-Loss Markov Random Fields / ILP,Python · Apache-2.0
+SymbolicAI (symai),https://github.com/ExtensityAI/symbolicai,Type 3 (Neuro | Symbolic),Compositional Neuro-Symbolic SDK,Dual .syn/.sem Symbol Algebra + @contract & Z3/Wolfram,Python · BSD-3
+Synalinks,https://github.com/SynaLinks/synalinks,Type 3 (Neuro | Symbolic),Declarative Neuro-Symbolic Graph SDK,"Keras-Style Typed DataModel DAGs (&, |, Branch)",Python · Apache-2.0
+OpenSSA & Kognitos,https://github.com/aitomatic/openssa,Type 3 / Type 6,Hierarchical Specialist Agents & English Rules,Hierarchical Task Plans + Auditable Domain Knowledge,Python · Apache-2.0 / SaaS
+AWS Bedrock Automated Reasoning,https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-automated-reasoning-checks.html,Type 3 / Type 6,Cloud Formal Policy Verifier,Automated Formal Logic Translation & SMT Policy Checks,Managed Cloud Service
+YPipe (Manifold Engine + SmartPipes + KnowledgePipes),https://ypipe.com/,Type 3 / Type 6 (Neuro <-> Symbolic),Local/On-Prem Neuro-Symbolic Platform,22 ms INT8 Symbolizer + Ontologies + SQL & Precondition Verifier,Java / Polyglot · On-Premise
+AlphaGeometry2 + DDAR2,https://github.com/google-deepmind/alphageometry,Type 2 / Type 6 (Symbolic[Neuro]),Solver-Guided Theorem Prover,C++ DDAR2 Deductive-Algebraic Closure + SKEST Search,C++ / Python · Apache-2.0
+AlphaProof + Lean 4,https://github.com/leanprover/lean4,Type 2 / Type 6 (Symbolic[Neuro]),Kernel-Verified Math RL,Lean 4 Dependent Type-Theory Kernel + AlphaZero MCTS,Lean 4 / C++ · Apache-2.0
+AlphaDev,https://github.com/google-deepmind/alphadev,Type 2 (Symbolic[Neuro]),Verified Assembly Synthesis,MCTS + Exact 0-1 Permutation & CPU Latency Oracle,Python / C++ · Apache-2.0
+AiZynthFinder,https://github.com/MolecularAI/aizynthfinder,Type 2 (Symbolic[Neuro]),Chemical Retrosynthesis Search,MCTS / Retro* + RDKit SMARTS Reaction Rules,Python / ONNX · MIT
+PSALM-V + Fast Downward,https://psalmv.github.io/,Type 6 (Neuro <-> Symbolic),Embodied PDDL Rule Induction,PDDL Domain Belief Tree + Fast Downward Planner,Python / PDDL · Open
