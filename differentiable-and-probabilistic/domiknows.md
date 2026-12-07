@@ -2,7 +2,7 @@
 
 [← `Frameworks & Architectures` Master List](../README.md) · [📊 26-Framework Matrix CSV](../data/frameworks-and-architectures-matrix.csv) · [🔎 `Symbolizers`](https://github.com/neurosymbolic-ai/symbolizers) · [🧭 `Ontologies`](https://github.com/neurosymbolic-ai/ontologies-and-schemas) · [⚙️ `Symbolic Engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)
 
-**[DomiKnowS](https://github.com/HLR/DomiKnowS)** (`Apache-2.0`, UIUC / Michigan State Heterogeneous Learning & Reasoning Lab — Rajaby Faghihi, Guo, Uszok, Nafar & Kordjamshidi, *EMNLP* 2021) is a **declarative Python Neuro-Symbolic modeling framework** (`Kautz Type 3 / Type 4`). It separates **domain ontology & logical constraint declaration** (`Concept`, `Relation`, `ifL`, `andL`, `exactL`, `atLeastL`) from PyTorch sensor architectures, compiling the declared rules into both **training-time Primal-Dual / Semantic Loss** AND **test-time exact Integer Linear Programming (`ILP` via Gurobi / MiniSat)** so test-time outputs are **guaranteed `100%` constraint-compliant**!
+**[DomiKnowS](https://github.com/HLR/DomiKnowS)** (`MIT`, Michigan State University / IHMC Heterogeneous Learning & Reasoning Lab — Rajaby Faghihi, Guo, Uszok, Raisi, Nafar & Kordjamshidi, *EMNLP* 2021) is a **declarative Python Neuro-Symbolic modeling framework** (`Kautz Type 3 / Type 4`). It separates **domain ontology & logical constraint declaration** (`Concept`, `Relation`, `ifL`, `andL`, `exactL`, `atLeastL`) from PyTorch sensor architectures, compiling the declared rules into both **training-time Primal-Dual / Semantic Loss** AND **test-time exact Integer Linear Programming (`ILP` via Gurobi)** so test-time outputs satisfy all declared constraints whenever the `ILP` instance is feasible and solved to optimality.
 
 ---
 
@@ -18,8 +18,8 @@
 ## 2. Python Reference Blueprint (`DomiKnowS` Declarative Ontology + `ILP`)
 
 ```python
-from domiknows.graph import Graph, Concept, Relation
-from domiknows.graph.logicalConstrain import ifL, nandL, exactL
+from domiknows.graph import Graph, Concept
+from domiknows.graph.logicalConstrain import ifL, andL, nandL
 
 with Graph("clinical_ie") as graph:
     Span = Concept(name="span")
@@ -27,13 +27,13 @@ with Graph("clinical_ie") as graph:
     Dosage = Span(name="dosage")
     Condition = Span(name="condition")
 
-    # Mutual exclusion: a text span cannot simultaneously be a Drug and a MedicalCondition
+    # Mutual exclusion: a text span cannot simultaneously be a Drug and a Condition
     nandL(Drug, Condition)
 
     HasDosage = Concept(name="has_dosage")
     arg_d, arg_m = HasDosage.has_a(arg1=Drug, arg2=Dosage)
     # Typing implication: if HasDosage(x, y) holds, x MUST be Drug and y MUST be Dosage
-    ifL(HasDosage("r"), andL(Drug("x", path=("r", arg_d)), Dosage("y", path=("r", arg_m))))
+    ifL(HasDosage("r"), andL(Drug(path=("r", arg_d)), Dosage(path=("r", arg_m))))
 ```
 
 ---
@@ -43,6 +43,6 @@ with Graph("clinical_ie") as graph:
 | Axis | Technical Assessment |
 | :--- | :--- |
 | **Kautz Type & Complexity** | **Type 3 / Type 4** · Differentiable Primal-Dual/T-Norm training + `NP`-hard `ILP` MAP decoding per sentence/instance |
-| **Where It Excels** | Structured NLP information extraction, visual relation detection, and spatial reasoning where **test-time `0%` constraint violation** is mandatory via `ILP` |
-| **Trade-Offs** | Commercial `Gurobi` license often used for fastest `ILP` solving (open-source `MiniSat`/`PuLP` fallbacks included, slower on dense instances) |
-| **References & Repo** | Rajaby Faghihi et al., *EMNLP Demo* 2021 ([`arXiv:2108.12370`](https://arxiv.org/abs/2108.12370)) · [`HLR/DomiKnowS`](https://github.com/HLR/DomiKnowS) (`Apache-2.0`) |
+| **Where It Excels** | Structured NLP information extraction, visual relation detection, and spatial reasoning where hard test-time constraint satisfaction (when the `ILP` is feasible and solved to optimality) is required |
+| **Trade-Offs** | Relies on `Gurobi` (`gurobipy`, commercial license required beyond restricted/academic tiers) as its `ILP` solver (`scipy` is in `requirements.txt`; no `MiniSat` or `PuLP` backend) |
+| **References & Repo** | Rajaby Faghihi et al., *EMNLP Demo* 2021 ([`arXiv:2108.12370`](https://arxiv.org/abs/2108.12370)) · [`HLR/DomiKnowS`](https://github.com/HLR/DomiKnowS) (`MIT`) |

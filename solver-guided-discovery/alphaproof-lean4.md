@@ -2,7 +2,9 @@
 
 [← `Frameworks & Architectures` Master List](../README.md) · [📊 Matrix CSV](../data/frameworks-and-architectures-matrix.csv) · [🔎 `Symbolizers`](https://github.com/neurosymbolic-ai/symbolizers) · [🧭 `Ontologies`](https://github.com/neurosymbolic-ai/ontologies-and-schemas) · [⚙️ `Symbolic Engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)
 
-Natural-language Chain-of-Thought (CoT) reasoning in algebra and number theory suffers from silent logical leaps: a single invalid inequality invalidates an entire proof without syntactic warning. **[AlphaProof](https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/)** (Google DeepMind, 2024–2025) paired an AlphaZero reinforcement learning loop and a Gemini auto-formalizer with the interactive theorem prover **[Lean 4](https://github.com/leanprover/lean4)** ([Moura & Ullrich, CADE 2021](https://lean-lang.org/papers/lean4.pdf)) and **[Mathlib4](https://github.com/leanprover-community/mathlib4)** to solve IMO 2024 problems P1, P2, and P6—achieving an Olympiad silver-medal score (`28/42` combined with AlphaGeometry2) with zero accepted logical hallucinations.
+Natural-language Chain-of-Thought (CoT) reasoning in algebra and number theory suffers from silent logical leaps: a single invalid inequality invalidates an entire proof without syntactic warning. **[AlphaProof](https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/)** (Google DeepMind, 2024; Thomas Hubert et al., *Nature*, November 2025) paired an AlphaZero reinforcement learning loop and a Gemini auto-formalizer with the interactive theorem prover **[Lean 4](https://github.com/leanprover/lean4)** ([Moura & Ullrich, CADE 2021](https://lean-lang.org/papers/lean4.pdf)) and **[Mathlib4](https://github.com/leanprover-community/mathlib4)** to solve IMO 2024 problems P1, P2, and P6—achieving an Olympiad silver-medal score (`28/42` combined with AlphaGeometry2) with zero accepted logical hallucinations.
+
+> **Architecture & Licensing Split:** **AlphaProof** itself is a **closed-source, proprietary** Google DeepMind neuro-symbolic RL + auto-formalizer system (no public repository or API). By contrast, the linked open-source components—**[Lean 4](https://github.com/leanprover/lean4)** and **[Mathlib4](https://github.com/leanprover-community/mathlib4)** (`Apache-2.0`)—are **100% pure symbolic** dependent type-theory proof-checking infrastructure with no neural component out-of-the-box.
 
 ---
 
@@ -18,7 +20,9 @@ AlphaProof couples continuous neural tactic search with Lean 4's small, trusted 
 
 ---
 
-## Reference Lean 4 Formalization & Tactic Verification Snippet
+## Pure Symbolic Lean 4 + Mathlib4 Verification Example
+
+> **Note:** Because AlphaProof is proprietary with no public API or open-source release, the snippet below demonstrates **pure symbolic Lean 4 / Mathlib4 kernel typechecking only**.
 
 ```lean
 import Mathlib.Tactic
@@ -67,7 +71,8 @@ theorem dosage_gate_sound (d m : Nat) (c : Bool) :
 
 ## Primary References
 
-* Google DeepMind AlphaProof & AlphaGeometry 2 Technical Report, *"AI achieves silver-medal standard solving International Mathematical Olympiad problems"*, 2024: https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/
+* Thomas Hubert et al., *"Olympiad-level formal mathematical reasoning with reinforcement learning"*, *Nature* (November 2025)
+* Google DeepMind AlphaProof & AlphaGeometry 2 Report, *"AI achieves silver-medal standard solving International Mathematical Olympiad problems"*, July 2024: https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/
 * Leonardo de Moura, Sebastian Ullrich, *"The Lean 4 Theorem Prover and Programming Language"*, CADE-28, Springer LNCS 12699, 2021: https://lean-lang.org/papers/lean4.pdf
-* Lean 4 Compiler & Kernel Repository: https://github.com/leanprover/lean4
-* Lean Prover Community — `mathlib4` Mathematical Library: https://github.com/leanprover-community/mathlib4
+* Lean 4 Compiler & Kernel Repository (`Apache-2.0`): https://github.com/leanprover/lean4
+* Lean Prover Community — `mathlib4` Mathematical Library (`Apache-2.0`): https://github.com/leanprover-community/mathlib4

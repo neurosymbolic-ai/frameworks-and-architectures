@@ -2,7 +2,7 @@
 
 [← `Frameworks & Architectures` Master List](../README.md) · [📊 Matrix CSV](../data/frameworks-and-architectures-matrix.csv) · [🔎 `Symbolizers`](https://github.com/neurosymbolic-ai/symbolizers) · [🧭 `Ontologies`](https://github.com/neurosymbolic-ai/ontologies-and-schemas) · [⚙️ `Symbolic Engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)
 
-Computer-aided synthesis planning (CASP) requires decomposing a target organic molecule backward into commercially purchasable precursors across an exponentially branching reaction space. Pure sequence-to-sequence SMILES generators frequently emit chemically invalid disconnections, whereas unguided symbolic rule expansion explodes combinatorially. **[AiZynthFinder](https://github.com/MolecularAI/aizynthfinder)** (MIT License, AstraZeneca Molecular AI; [Genheden et al., 2020](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-020-00472-1); [Saigiridharan et al., 2024](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00860-x)) solves multi-step retrosynthesis in industrial production by embedding ONNX neural policy and filter networks inside symbolic **Monte Carlo Tree Search (MCTS)** and **Retro\*** search backed by **[RDKit](https://github.com/rdkit/rdkit)** SMARTS chemistry.
+Computer-aided synthesis planning (CASP) requires decomposing a target organic molecule backward into commercially purchasable precursors across an exponentially branching reaction space. Pure sequence-to-sequence SMILES generators frequently emit chemically invalid disconnections, whereas unguided symbolic rule expansion explodes combinatorially. **[AiZynthFinder](https://github.com/MolecularAI/aizynthfinder)** (MIT License, AstraZeneca Molecular AI; [Genheden et al., 2020](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-020-00472-1); [Saigiridharan et al., 2024](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00860-x)) is a genuinely neuro-symbolic framework out-of-the-box (`Kautz Type 2: Symbolic[Neuro]`) that solves multi-step retrosynthesis in industrial production by embedding ONNX neural policy and filter networks inside symbolic **Monte Carlo Tree Search (MCTS)** and **Retro\*** search backed by **[RDKit](https://github.com/rdkit/rdkit)** (BSD-3-Clause) SMARTS chemistry.
 
 ---
 
@@ -24,7 +24,7 @@ Computer-aided synthesis planning (CASP) requires decomposing a target organic m
 ```python
 from aizynthfinder.aizynthfinder import AiZynthFinder
 
-# 1. Load declarative YAML configuration (ONNX expansion policy, quick-filter, ZINC stock)
+# 1. Load user-supplied declarative YAML configuration (local ONNX policies, quick-filter, ZINC stock HDF5)
 finder = AiZynthFinder(configfile="config.yml")
 finder.stock.select("zinc")
 finder.expansion_policy.select("uspto")
@@ -68,6 +68,6 @@ print(f"Solved in stock: {stats['is_solved']} | Top score: {stats['top_score']:.
 ## Primary References
 
 * Samuel Genheden, Amol Thakkar, Veronika Chadimová, Jean-Louis Reymond, Ola Engkvist, Esben Bjerrum, *"AiZynthFinder: a fast, robust and flexible open-source software for retrosynthetic planning"*, *Journal of Cheminformatics* 12, 70 (2020): https://jcheminf.biomedcentral.com/articles/10.1186/s13321-020-00472-1
-* Lakshidaa Saigiridharan, Alan Kai Hassen, Hanibalenga Lai, Paula Torren-Peraire, Ola Engkvist, Samuel Genheden, *"AiZynthFinder 4.0: developments based on learnings from 3 years of industrial application"*, *Journal of Cheminformatics* 16, 57 (2024): https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00860-x
+* Lakshidaa Saigiridharan, Alan Kai Hassen, Helen Lai, Paula Torren-Peraire, Ola Engkvist, Samuel Genheden, *"AiZynthFinder 4.0: developments based on learnings from 3 years of industrial application"*, *Journal of Cheminformatics* 16, 57 (2024): https://jcheminf.biomedcentral.com/articles/10.1186/s13321-024-00860-x
 * AstraZeneca MolecularAI — AiZynthFinder Repository (MIT): https://github.com/MolecularAI/aizynthfinder
-* RDKit Open-Source Cheminformatics: https://github.com/rdkit/rdkit
+* RDKit Open-Source Cheminformatics (BSD-3-Clause): https://github.com/rdkit/rdkit

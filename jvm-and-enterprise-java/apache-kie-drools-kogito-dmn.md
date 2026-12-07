@@ -2,7 +2,7 @@
 
 [← `Frameworks & Architectures` Master List](../README.md) · [📊 26-Framework Matrix CSV](../data/frameworks-and-architectures-matrix.csv) · [🔎 `Symbolizers`](https://github.com/neurosymbolic-ai/symbolizers) · [🧭 `Ontologies`](https://github.com/neurosymbolic-ai/ontologies-and-schemas) · [⚙️ `Symbolic Engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)
 
-**[Apache KIE (`Drools`, `jBPM`, `SonataFlow` / `Kogito`)](https://github.com/apache/incubator-kie-drools)** (`Apache-2.0`) is the enterprise JVM standard for **forward/backward-chaining production rule inference (`Phreak` algorithm)** and **OMG `DMN` (*Decision Model and Notation* — `FEEL` expression language)** tabular decision verification. Paired with [`Spring AI`](spring-ai.md), [`LangChain4j`](langchain4j-and-quarkus.md), or [`YPipe`](ypipe-manifold-platform.md), `Drools` + `DMN` acts as a zero-hallucination **symbolic compliance firewall** across banking underwriting, insurance claims triage, and clinical decision support.
+**[Apache KIE (incubating)](https://kie.apache.org/)** (`Drools`, `jBPM`, `SonataFlow` / `Kogito`, `Apache-2.0`) is a **pure symbolic** enterprise JVM standard for **forward/backward-chaining production rule inference (`Phreak` algorithm)** and **OMG `DMN` (*Decision Model and Notation* — `FEEL` expression language)** tabular decision verification. It contains **no native neural or LLM component out of the box**; when coupled externally with an LLM or neural extractor via [`Spring AI`](spring-ai.md), [`LangChain4j`](langchain4j-and-quarkus.md), or [`YPipe`](ypipe-manifold-platform.md) in a `Type 2` / `Type 3` (`Neuro | Symbolic` / `LLM-Modulo`) pipeline, `Drools` + `DMN` acts as a **deterministic symbolic compliance firewall** across banking underwriting, insurance claims triage, and clinical decision support (noting that rule outputs still depend on upstream extraction accuracy).
 
 ---
 
@@ -29,11 +29,12 @@ end
 ```
 
 ```java
-// Stateless or Stateful KieSession gating an LLM's proposed loan decision
+// Stateful KieSession gating an LLM's proposed loan decision
 kieSession.insert(extractedLoanApplication);
 kieSession.fireAllRules();
 var violations = kieSession.getObjects(o -> o instanceof PolicyViolation);
 if (!violations.isEmpty()) {
+    // Application-level rejection response (GuardResult is user code, not an org.kie.api.* class)
     return GuardResult.rejectWithProof(violations);
 }
 ```
@@ -44,7 +45,7 @@ if (!violations.isEmpty()) {
 
 | Dimension | Specification & Engineering Trade-Off |
 | :--- | :--- |
-| **Kautz Taxonomy Role** | **Type 3 / Type 6 (`Neuro ⇄ Symbolic`)** — `insertLogical` truth maintenance + `DMN` compliance tables gating neural extractors/agents |
+| **Kautz Taxonomy Role** | **Pure Symbolic Engine $\rightarrow$ Type 2 / Type 3 (`Neuro \| Symbolic` / `LLM-Modulo`) Verifier** when coupled externally with an LLM or neural extractor (`insertLogical` truth maintenance + `DMN` compliance tables) |
 | **Key Strength** | Battle-tested across Fortune 500 banks/insurers; native `insertLogical` JTMS contraction; `DMN` standard readable by legal/compliance auditors (`EU AI Act` Art. 12–14) |
-| **Trade-Offs** | Forward-chaining rules evaluate existing combinations rather than solving open-ended combinatorial math/SAT puzzles (pair with [`Timefold`](timefold-solver.md) or `Z3` for optimization/SMT) |
-| **Repository & License** | [`apache/incubator-kie-drools`](https://github.com/apache/incubator-kie-drools) · `Apache-2.0` (`Java 17+`) |
+| **Trade-Offs** | No native neural/LLM component; forward-chaining rules evaluate existing combinations rather than solving open-ended combinatorial math/SAT puzzles (pair with [`Timefold`](timefold-solver.md) or `Z3` for optimization/SMT) |
+| **Repositories & License** | [`apache/incubator-kie-drools`](https://github.com/apache/incubator-kie-drools) · [`apache/incubator-kie-kogito-runtimes`](https://github.com/apache/incubator-kie-kogito-runtimes) · [`apache/incubator-kie-tools`](https://github.com/apache/incubator-kie-tools) (`Apache KIE (incubating)`, `Apache-2.0`, `Java 17+`) |

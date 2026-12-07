@@ -2,7 +2,7 @@
 
 [← `Frameworks & Architectures` Master List](../README.md) · [📊 26-Framework Matrix CSV](../data/frameworks-and-architectures-matrix.csv) · [🔎 `Symbolizers`](https://github.com/neurosymbolic-ai/symbolizers) · [🧭 `Ontologies`](https://github.com/neurosymbolic-ai/ontologies-and-schemas) · [⚙️ `Symbolic Engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)
 
-**[LTNtorch](https://github.com/tommasocarraro/LTNtorch)** (`MIT`, implementing **Logic Tensor Networks** by Badreddine, d'Avila Garcez, Serafini & Spranger, *Artificial Intelligence* 2022) is the canonical **Kautz Type 5 (`Neuro_{Symbolic}`)** PyTorch library. It compiles First-Order Logic (`FOL`) constants, functions, predicates, connectives ($\wedge, \vee, \neg, \rightarrow$), and quantifiers ($\forall, \exists$) directly into differentiable **Real Logic** tensor operations so unlabeled data batches can be regularized by domain axioms during gradient descent.
+**[LTNtorch](https://github.com/tommasocarraro/LTNtorch)** (`MIT`, Tommaso Carraro's PyTorch implementation of **Logic Tensor Networks**, originally introduced in TensorFlow by Badreddine, d'Avila Garcez, Serafini & Spranger, *Artificial Intelligence* 2022) is the canonical **Kautz Type 5 (`Neuro_{Symbolic}`)** PyTorch library. It compiles First-Order Logic (`FOL`) constants, functions, predicates, connectives ($\wedge, \vee, \neg, \rightarrow$), and quantifiers ($\forall, \exists$) directly into differentiable **Real Logic** tensor operations so unlabeled data batches can be regularized by domain axioms during gradient descent.
 
 ![LTNtorch Real Logic tensor grounding architecture](../images/ltntorch-ibm-lnn-real-logic.png)
 
@@ -28,7 +28,7 @@ class SafeDoseMLP(nn.Module):
         super().__init__()
         self.net = nn.Sequential(nn.Linear(dim * 2, 16), nn.ELU(), nn.Linear(16, 1), nn.Sigmoid())
     def forward(self, patient_x: torch.Tensor, drug_y: torch.Tensor) -> torch.Tensor:
-        return self.net(torch.cat([patient_x, drug_y], dim=-1))
+        return self.net(torch.cat([patient_x, drug_y], dim=-1)).squeeze(dim=-1)
 
 SafeToPrescribe = ltn.Predicate(SafeDoseMLP(dim=8))
 Not = ltn.Connective(ltn.fuzzy_ops.NotStandard())
@@ -47,7 +47,7 @@ loss.backward()
 
 | Axis | Technical Assessment |
 | :--- | :--- |
-| **Kautz Type & Complexity** | **Type 5 (`Neuro_{Symbolic}`)** · $O(N^k \\cdot C_{\\text{MLP}})$ Cartesian tensor grid across $k$ nested quantified variables |
+| **Kautz Type & Complexity** | **Type 5 (`Neuro_{Symbolic}`)** · Informally scales as $O(N^k \cdot C_{\text{MLP}})$ across a Cartesian tensor grid of $k$ nested quantified variables (grounding cost estimate, not a formal theorem) |
 | **Where It Excels** | Semi-supervised relational classification, part-of-whole computer vision ontologies (`Pascal-Part`), and embedding prior domain laws when labeled training samples are scarce |
-| **Critical Production Caveat** | **Training-time soft regularization $\\neq$ test-time hard safety!** Because axioms are compiled into training loss rather than enforced by a test-time crisp solver, an OOD input can still violate the rule unless gated by a runtime symbolic critic |
-| **References & Repo** | Badreddine et al., *Artificial Intelligence* 303 (2022) ([`arXiv:2012.13635`](https://arxiv.org/abs/2012.13635)) · [`tommasocarraro/LTNtorch`](https://github.com/tommasocarraro/LTNtorch) (`MIT`) |
+| **Critical Production Caveat** | **Training-time soft regularization $\neq$ test-time hard safety!** Because axioms are compiled into training loss rather than enforced by a test-time crisp solver, an OOD input can still violate the rule unless gated by a runtime symbolic critic |
+| **References & Repo** | Badreddine et al., *Artificial Intelligence* 303 (2022) ([`arXiv:2012.13635`](https://arxiv.org/abs/2012.13635), foundational TensorFlow LTN) · [`tommasocarraro/LTNtorch`](https://github.com/tommasocarraro/LTNtorch) (`MIT`, PyTorch implementation by Tommaso Carraro) |

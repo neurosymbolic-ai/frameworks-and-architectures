@@ -19,20 +19,20 @@
 ## 2. Python Reference Blueprint (`IBM LNN` Omnidirectional Deduction)
 
 ```python
-from lnn import Model, Predicate, Variable, And, Implies, ForAll, Fact
+from lnn import Model, Predicate, Variable, And, Implies, Forall, Fact
 
 model = Model()
 x = Variable("x")
 HighFever, ElevatedCRP, SepsisAlert = Predicate("HighFever"), Predicate("ElevatedCRP"), Predicate("SepsisAlert")
 
-rule = ForAll(x, Implies(And(HighFever(x), ElevatedCRP(x)), SepsisAlert(x)))
-model.add_knowledge(rule)
+rule = Forall(x, Implies(And(HighFever(x), ElevatedCRP(x)), SepsisAlert(x)))
+model.add_knowledge(HighFever, ElevatedCRP, SepsisAlert, rule)
 model.add_data({
     HighFever: {"patient_1": Fact.TRUE},
     SepsisAlert: {"patient_1": Fact.FALSE},  # Observed negative outcome -> downward modus tollens!
 })
 
-model.infer()  # Infers ElevatedCRP("patient_1") == FALSE via downward inverse propagation!
+model.infer()  # Tightens ElevatedCRP("patient_1") truth-interval bounds toward Fact.FALSE (e.g., [0.0, 0.0] / [0, 1 - alpha]) via downward propagation!
 model.print()
 ```
 
@@ -42,7 +42,7 @@ model.print()
 
 | Axis | Technical Assessment |
 | :--- | :--- |
-| **Kautz Type & Complexity** | **Type 5 / Type 4** · $O(T_{\\text{fix}} \\cdot |E_{\\text{syntax}}| \\cdot B_{\\text{ground}})$ bidirectional bound tightening over grounded tables |
+| **Kautz Type & Complexity** | **Type 5 (`Neuro_{Symbolic}`)** · $O(T_{\text{fix}} \cdot |E_{\text{syntax}}| \cdot B_{\text{ground}})$ bidirectional bound tightening over grounded tables |
 | **Where It Excels** | Open-world knowledge bases with incomplete evidence (`[0, 1]`), explicit contradiction localization ($L > U$), and learning calibrated trust weights across noisy rule sources |
 | **Trade-Offs** | First-order relational join grounding in Python memory limits throughput on large multi-million-row enterprise SQL tables |
 | **References & Repo** | Riegel et al., *Logical Neural Networks* (2020) ([`arXiv:2006.13155`](https://arxiv.org/abs/2006.13155)) · [`IBM/LNN`](https://github.com/IBM/LNN) (`Apache-2.0`) |
