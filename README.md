@@ -9,7 +9,7 @@ Curated engineering directory, **Henry Kautz Type `1–6` classification matrix*
 > - **1. [`symbolizers`](https://github.com/neurosymbolic-ai/symbolizers)** — Convert raw prose, PDFs & tables into discrete symbols & `JSON-LD` (`GLiNER`, [`ypipe/gliner-neuro-symbolic-extractor`](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor), `SapBERT`, `Docling`, `Outlines`).
 > - **2. [`ontologies-and-schemas`](https://github.com/neurosymbolic-ai/ontologies-and-schemas)** — Ground symbols in `Schema.org`, `SNOMED CT`, `FIBO`, `W3C DPV`, `PROV-O`, `SHACL` & `NVIDIA Auto Ontology`.
 > - **3. [`symbolic-ai-engines`](https://github.com/neurosymbolic-ai/symbolic-ai-engines)** — Pure deterministic solvers (`Datalog`, `Prolog`, `ASP/Clingo`, `SMT/Z3`, `Drools`, `E-Graphs`, `PDDL`, `Lean 4`, `AGM`).
-> - **4. `frameworks-and-architectures` *(This Repo)*** — [Interactive Web Matrix (`31` Pages)](https://neurosymbolic-ai.github.io/frameworks-and-architectures/) · [`26-Framework CSV`](data/frameworks-and-architectures-matrix.csv)
+> - **4. `frameworks-and-architectures` *(This Repo)*** — [`26-Framework CSV`](data/frameworks-and-architectures-matrix.csv)
 > - **5. [`reasoning-datasets-and-benchmarks`](https://github.com/neurosymbolic-ai/reasoning-datasets-and-benchmarks)** — Evaluation suites where pure LLMs fail (`ARC-AGI`, `BFCL V4`, `FOLIO`, `AGM-Bench`, `GSM-Symbolic`, `PlanBench`).
 > - **6. [`mcp-and-agent-security`](https://github.com/neurosymbolic-ai/mcp-and-agent-security)** — MCP scanners, sandboxes, safe `Text-to-SQL` & deterministic pre-execution airlocks.
 

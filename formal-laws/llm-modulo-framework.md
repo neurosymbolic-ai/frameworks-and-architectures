@@ -181,7 +181,7 @@ Because the `800M` model no longer has to memorize global domain constraints or 
 ### Continue Exploring Formal Agent Laws & Blueprints
 
 - **Next Blueprint:** [Formal Verification for AI Agents: Mathematical Safety Over 'Vibe Operations'](./formal-verification-for-ai-agents.md)
-- **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/epistemic-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
+- **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/planning-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
 - **Background Industry Analysis:** [What Comes Next in AI (2026–2030 Prediction): Frontier AI IPOs, The AGI Myth & Sovereign Industrial AI](https://www.iunera.com/kraken/machine-learning-ai/what-a-neuro-symbolic-bfcl-ai-test-revealed-about-the-anthropic-ipo/)
 
 ---

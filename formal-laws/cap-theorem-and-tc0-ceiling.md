@@ -142,7 +142,7 @@ The script above illustrates a single workflow gate. In **YPipe** (a proprietary
 - **Engine Foundry (Right-Sized `0.8B`–`32B` Local Models):** Pairs compact local models (`Qwen3.5-0.8B` on a laptop CPU up to `32B` on local workstations) with the deterministic symbolic brain.
 
 ### Related Blueprints & Engineering Studies
-- **Companion Formal Blueprints:** [LLM-Modulo Frameworks](./llm-modulo-framework.md) • [Formal Verification for AI Agents](./formal-verification-for-ai-agents.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/epistemic-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
+- **Companion Formal Blueprints:** [LLM-Modulo Frameworks](./llm-modulo-framework.md) • [Formal Verification for AI Agents](./formal-verification-for-ai-agents.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/planning-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
 - [Re:Think Local AI: How an 800M Qwen Model in the YPipe Manifold Engine Beats 70B Cloud LLMs on a Business Laptop](https://www.iunera.com/kraken/enterprise-ai/rethink-local-ai-800m-qwen-ypipe-manifold-engine-business-laptop/)
 - [Agentic Loops Explained: Why Modern AI Is No Longer Just a Model](https://www.iunera.com/kraken/enterprise-ai/agentic-loops-explained-why-modern-ai-is-no-longer-just-a-model/)
 

@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://neurosymbolic-ai.github.io/frameworks-and-architectures/sitemap.xml

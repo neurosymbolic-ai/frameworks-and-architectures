@@ -169,7 +169,7 @@ Instead of an opaque neural activation dump, the audit log records the exact der
 ### Continue Exploring Formal Agent Laws & Blueprints
 
 - **Previous Blueprint:** [What Is an LLM-Modulo Framework? How Kambhampati’s Generate-Test-Critique Loop Solves the LLM Planning Wall](./llm-modulo-framework.md)
-- **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/epistemic-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
+- **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/planning-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
 - **Related Technical Guides:**
   - [Symbolic Test-Time Compute vs. 'Tokenmaxxing': Why 2ms of CPU Logic Beats 10,000 'Thinking Tokens'](https://www.iunera.com/kraken/neuro-symbolic-ai/agi-is-a-neuro-symbolic-harness-symbolic-speculative-decoding/)
   - [Neuro-Symbolic AI Foundations & Architecture](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/)

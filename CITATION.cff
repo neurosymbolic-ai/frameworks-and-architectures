@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: "Neuro-Symbolic AI Open Collective"
 repository-code: "https://github.com/neurosymbolic-ai/frameworks-and-architectures"
-url: "https://neurosymbolic-ai.github.io/frameworks-and-architectures/"
+url: "https://github.com/neurosymbolic-ai/frameworks-and-architectures"
 license: CC-BY-4.0
 version: "2026.12"
 date-released: "2026-12-07"
