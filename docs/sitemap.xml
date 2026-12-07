@@ -1,11 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/spring-ai.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/langchain4j-and-quarkus.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/embabel-agent-goap.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/timefold-solver.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/apache-kie-drools-kogito-dmn.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/apache-jena-and-rdf4j.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/ypipe-manifold-platform.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/scallop.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/deepproblog-pyreason-neurasp.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
-  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/ltntorch-and-ibm-lnn.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/deepproblog.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/neurasp.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/pyreason.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/ltntorch.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/ibm-lnn.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/neupsl.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/domiknows.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/symbolicai-symai.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/synalinks.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/dspy.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/openssa.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/kognitos.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
+  <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/aws-automated-reasoning.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/langchain-vs-neurosymbolic-ladder.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/alphageometry2-and-ddar2.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
   <url><loc>https://neurosymbolic-ai.github.io/frameworks-and-architectures/guides/alphaproof-lean4.html</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority></url>
