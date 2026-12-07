@@ -111,7 +111,7 @@ if __name__ == "__main__":
 ```
 
 ### Scaling Formal Verification Across Enterprise Workflows (`YPipe`)
-In **YPipe** (by iunera), this 3-ring formal verification shield is enforced declaratively across workflows (`SmartPipes`), ontologies (`KnowledgePipes`), and 45+ MCP tool connectors (`Couplings`)—allowing engineering teams to safely pair fast, **uncensored (abliterated) local models** (which have zero RLHF "alignment tax") with strict symbolic policy firewalls ([Neuro-Symbolic AI Architecture](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/)).
+In **YPipe** this 3-ring formal verification shield is enforced declaratively across workflows (`SmartPipes`), ontologies (`KnowledgePipes`), and 45+ MCP tool connectors (`Couplings`)—allowing engineering teams to safely pair fast, **uncensored (abliterated) local models** (which have zero RLHF "alignment tax") with strict symbolic policy firewalls ([Neuro-Symbolic AI Architecture](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/)).
 
 ---
 
@@ -153,7 +153,7 @@ Instead of an opaque neural activation dump, the audit log records the exact der
 - **Previous Blueprint:** [What Is an LLM-Modulo Framework? How Kambhampati’s Generate-Test-Critique Loop Solves the LLM Planning Wall](./llm-modulo-framework.md)
 - **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/epistemic-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
 - **Related Technical Guides:**
-  - [Symbolic Test-Time Compute vs. 'Tokenmaxxing': Why 2ms of CPU Logic Beats 10,000 'Thinking Tokens'](https://www.iunera.com/kraken/symbolic-test-time-compute-vs-tokenmaxxing/)
+  - [Symbolic Test-Time Compute vs. 'Tokenmaxxing': Why 2ms of CPU Logic Beats 10,000 'Thinking Tokens'](https://www.iunera.com/kraken/neuro-symbolic-ai/agi-is-a-neuro-symbolic-harness-symbolic-speculative-decoding/)
   - [Neuro-Symbolic AI Foundations & Architecture](https://www.iunera.com/kraken/neuro-symbolic-ai/what-is-neuro-symbolic-ai/)
 
 ---
@@ -163,8 +163,8 @@ Instead of an opaque neural activation dump, the audit log records the exact der
 - **Kambhampati et al. (2024):** [*LLMs Can't Plan, But Can Help Planning in LLM-Modulo Frameworks* (`arXiv:2402.01817`)](https://arxiv.org/abs/2402.01817)
 - **Liu et al., *TACL* (2024):** [*Lost in the Middle: How Language Models Use Long Contexts* (`arXiv:2307.03172`)](https://arxiv.org/abs/2307.03172)
 - **European Union:** [Regulation (EU) 2024/1689 — EU Artificial Intelligence Act](https://artificialintelligenceact.eu/)
-- [iunera Kraken Blog — *Sovereign AI in Europe: Why Enterprises Need More Than Consumer AI Platforms*](https://www.iunera.com/kraken/enterprise-ai/sovereign-ai-in-europe-why-enterprises-need-more-than-consumer-ai-platforms/)
-- [iunera Kraken Blog — *Why Running a Local LLM Does Not Give You an AI System*](https://www.iunera.com/kraken/projects/why-running-a-local-llm-does-not-give-you-an-ai-system/)
+- [*Sovereign AI in Europe: Why Enterprises Need More Than Consumer AI Platforms*](https://www.iunera.com/kraken/enterprise-ai/sovereign-ai-in-europe-why-enterprises-need-more-than-consumer-ai-platforms/)
+- [*Why Running a Local LLM Does Not Give You an AI System*](https://www.iunera.com/kraken/projects/why-running-a-local-llm-does-not-give-you-an-ai-system/)
 
 - **Z3 SMT Solver Reference:** [Microsoft Research Z3 Theorem Prover (`Z3Prover/z3`)](https://github.com/Z3Prover/z3)
 - **Formal State Specification:** [Leslie Lamport — *TLA+ Specification Language*](https://lamport.azurewebsites.net/tla/tla.html)

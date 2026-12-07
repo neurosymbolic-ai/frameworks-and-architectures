@@ -122,7 +122,7 @@ if __name__ == "__main__":
 
 ### Scaling LLM-Modulo Across Multi-Tool Workflows (`YPipe`)
 In **YPipe** (by iunera), the **LLM-Modulo Framework** is the core execution architecture powering `SmartPipes`:
-- As demonstrated in our benchmark study [*Re:Think Local AI: How an 800M Qwen 3.5 Model + The YPipe Manifold Engine Runs 7-Step Chained Tool Calls on a Laptop*](https://www.iunera.com/kraken/enterprise-ai/rethink-local-ai-800m-qwen-ypipe-manifold-engine-business-laptop/), wrapping an `800M` model in YPipe's symbolic critic bank allows it to complete **7-step chained enterprise tool workflows** on a standard CPU where unharnessed models collapse at Step 2.
+- As demonstrated in empirical sub-1B CPU benchmarks [*Re:Think Local AI: How an 800M Qwen 3.5 Model + The YPipe Manifold Engine Runs 7-Step Chained Tool Calls on a Laptop*](https://www.iunera.com/kraken/enterprise-ai/rethink-local-ai-800m-qwen-ypipe-manifold-engine-business-laptop/), wrapping an `800M` model in YPipe's symbolic critic bank allows it to complete **7-step chained enterprise tool workflows** on a standard CPU where unharnessed models collapse at Step 2.
 
 ---
 
@@ -163,7 +163,7 @@ Because the `800M` model no longer has to memorize global domain constraints or 
 
 - **Next Blueprint:** [Formal Verification for AI Agents: Mathematical Safety Over 'Vibe Operations'](./formal-verification-for-ai-agents.md)
 - **Companion Blueprints:** [The CAP Theorem of AI Agents & The TC⁰ Ceiling](./cap-theorem-and-tc0-ceiling.md) • [AGM Belief Revision & 'Zombie Context' (`symbolic-ai-engines`)](https://github.com/neurosymbolic-ai/symbolic-ai-engines/blob/main/epistemic-and-belief-revision/kleene-k3-and-agm-belief-revision.md)
-- **Background Industry Analysis:** [What Comes Next in AI (2026–2030 Prediction): Frontier AI IPOs, The AGI Myth & Sovereign Industrial AI](https://www.iunera.com/kraken/what-comes-next-ai-ipos-agi-and-industrial-ai/)
+- **Background Industry Analysis:** [What Comes Next in AI (2026–2030 Prediction): Frontier AI IPOs, The AGI Myth & Sovereign Industrial AI](https://www.iunera.com/kraken/machine-learning-ai/what-a-neuro-symbolic-bfcl-ai-test-revealed-about-the-anthropic-ipo/)
 
 ---
 
@@ -173,5 +173,5 @@ Because the `800M` model no longer has to memorize global domain constraints or 
 - **Valmeekam et al., *NeurIPS* (2023):** [*On the Planning Abilities of Large Language Models* (`arXiv:2305.15771`)](https://arxiv.org/abs/2305.15771)
 - **Dziri et al., *NeurIPS* (2023):** [*Faith and Fate: Limits of Transformers on Compositionality* (`arXiv:2305.18654`)](https://arxiv.org/abs/2305.18654)
 - **Huang et al., *ICLR* (2024):** [*Large Language Models Cannot Self-Correct Reasoning Yet* (`arXiv:2310.01798`)](https://arxiv.org/abs/2310.01798)
-- [iunera Kraken Blog — *Re:Think Local AI: How an 800M Qwen 3.5 Model + The YPipe Manifold Engine Runs 7-Step Chained Tool Calls on a Laptop*](https://www.iunera.com/kraken/enterprise-ai/rethink-local-ai-800m-qwen-ypipe-manifold-engine-business-laptop/)
-- [iunera Kraken Blog — *Agentic Loops Explained: Why Modern AI Is No Longer Just a Model*](https://www.iunera.com/kraken/enterprise-ai/agentic-loops-explained-why-modern-ai-is-no-longer-just-a-model/)
+- [*Re:Think Local AI: How an 800M Qwen 3.5 Model + The YPipe Manifold Engine Runs 7-Step Chained Tool Calls on a Laptop*](https://www.iunera.com/kraken/enterprise-ai/rethink-local-ai-800m-qwen-ypipe-manifold-engine-business-laptop/)
+- [*Agentic Loops Explained: Why Modern AI Is No Longer Just a Model*](https://www.iunera.com/kraken/enterprise-ai/agentic-loops-explained-why-modern-ai-is-no-longer-just-a-model/)
